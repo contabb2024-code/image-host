@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="455" viewBox="0 0 880 455" preserveAspectRatio="xMidYMid meet">
+
+  <defs>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <linearGradient id="tongue-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="palate-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="lip-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect x="2" y="2" width="876" height="451" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="28" y="38" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#0F172A">英语 28 个辅音口腔发音部位全景图</text>
+  <text x="28" y="60" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#64748B">蓝色＝清辅音（声带不振、强送气）　｜　红色＝浊辅音（声带振动、弱送气）</text>
+  <rect x="24" y="76" width="352" height="354" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <path d="M 110 92 C 195 82, 315 102, 342 195 C 358 250, 348 310, 336 414 L 195 414 C 192 378, 178 360, 148 358 C 102 356, 86 334, 92 312 C 95 300, 102 292, 92 280 C 82 270, 96 254, 102 246 C 84 236, 60 226, 56 212 C 52 196, 86 172, 96 152 C 102 135, 98 108, 110 92 Z" fill="#FFF7ED" stroke="#94A3B8" stroke-width="1.8"/>
+  <path d="M 96 196 C 122 150, 212 138, 265 170 C 288 185, 294 218, 286 248 L 266 236 C 266 205, 250 185, 212 182 C 168 178, 132 190, 110 206 Z" fill="#EDE9FE" stroke="#A78BFA" stroke-width="1.3"/>
+  <text x="198" y="169" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#6D28D9" text-anchor="middle">鼻腔（鼻音通道）</text>
+  <path d="M 118 242 C 126 226, 145 212, 184 205 C 224 198, 258 212, 268 244 C 272 256, 265 266, 258 258 C 250 236, 224 220, 185 222 C 150 224, 134 235, 126 246 Z" fill="url(#palate-grad)" stroke="#D97706" stroke-width="1.3"/>
+  <path d="M 111 245 L 122 245 L 120 264 L 111 262 Z" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <path d="M 114 282 L 124 282 L 124 298 L 114 297 Z" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3"/>
+  <path d="M 94 246 C 103 242, 111 246, 110 256 C 108 263, 98 262, 94 256 Z" fill="url(#lip-grad)"/>
+  <path d="M 94 282 C 102 276, 112 280, 112 290 C 110 298, 100 298, 94 292 Z" fill="url(#lip-grad)"/>
+  <path d="M 128 286 C 142 260, 178 244, 218 246 C 254 248, 272 278, 270 322 C 268 348, 254 366, 240 370 L 152 346 C 134 332, 122 308, 128 286 Z" fill="url(#tongue-grad)" stroke="#E11D48" stroke-width="1.6"/>
+  <text x="200" y="302" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#881337" text-anchor="middle">舌体</text>
+  <text x="147" y="280" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="9.5" fill="#9F1239">舌尖</text>
+  <text x="178" y="264" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="9.5" fill="#9F1239">舌前</text>
+  <text x="224" y="268" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="9.5" fill="#9F1239">舌后</text>
+  <path d="M 278 248 L 280 412 M 298 246 L 300 412" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="3,2"/>
+  <ellipse cx="289" cy="382" rx="13" ry="6" fill="#FEE2E2" stroke="#E11D48" stroke-width="1.5"/>
+  <text x="268" y="386" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="600" fill="#BE123C" text-anchor="end">声带/声门</text>
+  <circle cx="90" cy="253" r="8.5" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="90" y="256.5" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <rect x="394" y="76" width="462" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="408" y="98" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#0F172A">① 双唇</text>
+  <text x="480" y="98" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="10.5" fill="#64748B">Bilabial</text>
+  <rect x="572" y="82" width="124" height="24" rx="5" fill="#EFF6FF"/>
+  <text x="634" y="98" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">/p/</text>
+  <rect x="704" y="82" width="144" height="24" rx="5" fill="#FFF1F2"/>
+  <text x="776" y="98" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="700" fill="#BE123C" text-anchor="middle">/b/ /m/ /w/</text>
+  <circle cx="102" cy="286" r="8.5" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="102" y="289.5" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <rect x="394" y="120" width="462" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="408" y="142" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#0F172A">② 唇齿</text>
+  <text x="480" y="142" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="10.5" fill="#64748B">Labiodental</text>
+  <rect x="572" y="126" width="124" height="24" rx="5" fill="#EFF6FF"/>
+  <text x="634" y="142" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">/f/</text>
+  <rect x="704" y="126" width="144" height="24" rx="5" fill="#FFF1F2"/>
+  <text x="776" y="142" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="700" fill="#BE123C" text-anchor="middle">/v/</text>
+  <circle cx="122" cy="268" r="8.5" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="122" y="271.5" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <rect x="394" y="164" width="462" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="408" y="186" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#0F172A">③ 齿间</text>
+  <text x="480" y="186" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="10.5" fill="#64748B">Dental</text>
+  <rect x="572" y="170" width="124" height="24" rx="5" fill="#EFF6FF"/>
+  <text x="634" y="186" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">/θ/</text>
+  <rect x="704" y="170" width="144" height="24" rx="5" fill="#FFF1F2"/>
+  <text x="776" y="186" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="700" fill="#BE123C" text-anchor="middle">/ð/</text>
+  <circle cx="134" cy="232" r="8.5" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="134" y="235.5" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+  <rect x="394" y="208" width="462" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="408" y="230" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#0F172A">④ 上齿龈</text>
+  <text x="480" y="230" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="10.5" fill="#64748B">Alveolar</text>
+  <rect x="572" y="214" width="124" height="24" rx="5" fill="#EFF6FF"/>
+  <text x="634" y="230" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">/t/ /s/ /ts/</text>
+  <rect x="704" y="214" width="144" height="24" rx="5" fill="#FFF1F2"/>
+  <text x="776" y="230" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="700" fill="#BE123C" text-anchor="middle">/d/ /z/ /dz/ /n/ /l/</text>
+  <circle cx="162" cy="218" r="8.5" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="162" y="221.5" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+  <rect x="394" y="252" width="462" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="408" y="274" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#0F172A">⑤ 齿龈后</text>
+  <text x="480" y="274" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="10.5" fill="#64748B">Post-alveolar</text>
+  <rect x="572" y="258" width="124" height="24" rx="5" fill="#EFF6FF"/>
+  <text x="634" y="274" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">/ʃ/ /tʃ/ /tr/</text>
+  <rect x="704" y="258" width="144" height="24" rx="5" fill="#FFF1F2"/>
+  <text x="776" y="274" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="700" fill="#BE123C" text-anchor="middle">/ʒ/ /dʒ/ /dr/ /r/</text>
+  <circle cx="198" cy="212" r="8.5" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="198" y="215.5" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+  <rect x="394" y="296" width="462" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="408" y="318" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#0F172A">⑥ 硬腭</text>
+  <text x="480" y="318" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="10.5" fill="#64748B">Palatal</text>
+  <rect x="572" y="302" width="124" height="24" rx="5" fill="#EFF6FF"/>
+  <text x="634" y="318" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">—</text>
+  <rect x="704" y="302" width="144" height="24" rx="5" fill="#FFF1F2"/>
+  <text x="776" y="318" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="700" fill="#BE123C" text-anchor="middle">/j/</text>
+  <circle cx="245" cy="224" r="8.5" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="245" y="227.5" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text>
+  <rect x="394" y="340" width="462" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="408" y="362" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#0F172A">⑦ 软腭</text>
+  <text x="480" y="362" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="10.5" fill="#64748B">Velar</text>
+  <rect x="572" y="346" width="124" height="24" rx="5" fill="#EFF6FF"/>
+  <text x="634" y="362" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">/k/</text>
+  <rect x="704" y="346" width="144" height="24" rx="5" fill="#FFF1F2"/>
+  <text x="776" y="362" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="700" fill="#BE123C" text-anchor="middle">/ɡ/ /ŋ/</text>
+  <circle cx="289" cy="382" r="8.5" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="289" y="385.5" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text>
+  <rect x="394" y="384" width="462" height="36" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="408" y="406" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#0F172A">⑧ 声门</text>
+  <text x="480" y="406" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="10.5" fill="#64748B">Glottal</text>
+  <rect x="572" y="390" width="124" height="24" rx="5" fill="#EFF6FF"/>
+  <text x="634" y="406" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">/h/</text>
+  <rect x="704" y="390" width="144" height="24" rx="5" fill="#FFF1F2"/>
+  <text x="776" y="406" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="12.5" font-weight="700" fill="#BE123C" text-anchor="middle">—</text>
+  <text x="634" y="70" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">清辅音（不振动）</text>
+  <text x="776" y="70" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="700" fill="#BE123C" text-anchor="middle">浊辅音（声带振动）</text>
+</svg>
