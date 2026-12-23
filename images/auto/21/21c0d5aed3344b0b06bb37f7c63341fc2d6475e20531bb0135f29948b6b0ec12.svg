@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="445" viewBox="0 0 880 445" preserveAspectRatio="xMidYMid meet">
+
+  <defs>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arr-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#EA580C"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <linearGradient id="tongue-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="palate-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="lip-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect x="2" y="2" width="876" height="441" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="28" y="38" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#0F172A">英语 12 个单元音舌位四边形图（英式 RP）</text>
+  <text x="28" y="60" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#64748B">横轴：舌位前后（前 / 中 / 后）　｜　纵轴：舌位高低与牙床开合度（高→低，口型由小→大）</text>
+  <polygon points="225,105 775,105 775,345 415,345" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+  <line x1="500.0" y1="105" x2="595.0" y2="345" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <line x1="288.3333333333333" y1="185.0" x2="775" y2="185.0" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <line x1="351.6666666666667" y1="265.0" x2="775" y2="265.0" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <text x="267" y="81" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="600" fill="#334155" text-anchor="middle">前元音 Front</text>
+  <text x="500.0" y="81" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="600" fill="#334155" text-anchor="middle">中元音 Central</text>
+  <text x="733" y="81" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="600" fill="#334155" text-anchor="middle">后元音 Back</text>
+  <text x="789" y="109" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" fill="#64748B">高 (闭)</text>
+  <text x="789" y="189.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" fill="#64748B">半高</text>
+  <text x="789" y="269.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" fill="#64748B">半低</text>
+  <text x="789" y="349" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" fill="#64748B">低 (开)</text>
+  <rect x="24" y="96" width="166" height="256" rx="10" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.2"/>
+  <text x="107" y="119" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#9A3412" text-anchor="middle">前元音开口度窍门</text>
+  <text x="107" y="136" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#C2410C" text-anchor="middle">舌尖抵下齿 · 牙床渐大</text>
+  <text x="40" y="168" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="14" font-weight="700" fill="#E11D48">/iː/</text>
+  <text x="80" y="168" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">小拇指指尖</text>
+  <rect x="172" y="162.0" width="6" height="6" rx="3" fill="#E11D48" opacity="0.75"/>
+  <text x="40" y="216" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="14" font-weight="700" fill="#2563EB">/ɪ/</text>
+  <text x="80" y="216" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">小拇指 1/3</text>
+  <rect x="172" y="208.0" width="6" height="10" rx="3" fill="#2563EB" opacity="0.75"/>
+  <text x="40" y="266" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="14" font-weight="700" fill="#2563EB">/e/</text>
+  <text x="80" y="266" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">食指 1/3</text>
+  <rect x="172" y="255.5" width="6" height="15" rx="3" fill="#2563EB" opacity="0.75"/>
+  <text x="40" y="320" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="14" font-weight="700" fill="#2563EB">/æ/</text>
+  <text x="80" y="320" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">食指+中指叠加</text>
+  <rect x="172" y="306.0" width="6" height="22" rx="3" fill="#2563EB" opacity="0.75"/>
+  <line x1="175" y1="152" x2="175" y2="338" stroke="#EA580C" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#arr-orange)"/>
+  <circle cx="266.9" cy="124.2" r="7.5" fill="#E11D48" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="280.9" y="115.2" width="44" height="20" rx="5" fill="#FFF1F2" stroke="#E11D48" stroke-width="1"/>
+  <text x="302.9" y="130.2" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" fill="#E11D48" text-anchor="middle">/iː/</text>
+  <circle cx="384.5" cy="167.4" r="7.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="362.5" y="134.4" width="44" height="20" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1"/>
+  <text x="384.5" y="149.4" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" fill="#2563EB" text-anchor="middle">/ɪ/</text>
+  <circle cx="391.9" cy="237.0" r="7.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="369.9" y="204.0" width="44" height="20" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1"/>
+  <text x="391.9" y="219.0" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" fill="#2563EB" text-anchor="middle">/e/</text>
+  <circle cx="436.5" cy="313.8" r="7.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="414.5" y="280.8" width="44" height="20" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1"/>
+  <text x="436.5" y="295.8" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" fill="#2563EB" text-anchor="middle">/æ/</text>
+  <circle cx="549.4" cy="229.8" r="7.5" fill="#E11D48" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="527.4" y="196.8" width="44" height="20" rx="5" fill="#FFF1F2" stroke="#E11D48" stroke-width="1"/>
+  <text x="549.4" y="211.8" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" fill="#E11D48" text-anchor="middle">/ɜː/</text>
+  <circle cx="573.0" cy="268.2" r="7.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="586.0" y="260.2" width="44" height="20" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1"/>
+  <text x="608.0" y="275.2" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" fill="#2563EB" text-anchor="middle">/ə/</text>
+  <circle cx="620.4" cy="311.4" r="7.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="598.4" y="278.4" width="44" height="20" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1"/>
+  <text x="620.4" y="293.4" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" fill="#2563EB" text-anchor="middle">/ʌ/</text>
+  <circle cx="732.2" cy="124.2" r="12.5" fill="none" stroke="#E11D48" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <circle cx="732.2" cy="124.2" r="7.5" fill="#E11D48" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="670.2" y="115.2" width="44" height="20" rx="5" fill="#FFF1F2" stroke="#E11D48" stroke-width="1"/>
+  <text x="692.2" y="130.2" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" fill="#E11D48" text-anchor="middle">/uː/</text>
+  <circle cx="649.9" cy="167.4" r="12.5" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <circle cx="649.9" cy="167.4" r="7.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="627.9" y="133.4" width="44" height="20" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1"/>
+  <text x="649.9" y="148.4" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" fill="#2563EB" text-anchor="middle">/ʊ/</text>
+  <circle cx="738.9" cy="229.8" r="12.5" fill="none" stroke="#E11D48" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <circle cx="738.9" cy="229.8" r="7.5" fill="#E11D48" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="676.9" y="220.8" width="44" height="20" rx="5" fill="#FFF1F2" stroke="#E11D48" stroke-width="1"/>
+  <text x="698.9" y="235.8" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" fill="#E11D48" text-anchor="middle">/ɔː/</text>
+  <circle cx="731.6" cy="301.8" r="12.5" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <circle cx="731.6" cy="301.8" r="7.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="671.6" y="292.8" width="44" height="20" rx="5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1"/>
+  <text x="693.6" y="307.8" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" fill="#2563EB" text-anchor="middle">/ɒ/</text>
+  <circle cx="685.9" cy="330.6" r="7.5" fill="#E11D48" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="625.9" y="320.6" width="44" height="20" rx="5" fill="#FFF1F2" stroke="#E11D48" stroke-width="1"/>
+  <text x="647.9" y="335.6" font-family="'Lucida Grande', 'Helvetica Neue', 'Arial Unicode MS', 'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700" fill="#E11D48" text-anchor="middle">/ɑː/</text>
+  <rect x="24" y="372" width="832" height="52" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="58" cy="398" r="6.5" fill="#E11D48"/>
+  <text x="72" y="402" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#1E293B">长元音（5 个，占 1 拍）</text>
+  <circle cx="255" cy="398" r="6.5" fill="#2563EB"/>
+  <text x="269" y="402" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#1E293B">短元音（7 个，占半拍）</text>
+  <circle cx="458" cy="398" r="10" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <circle cx="458" cy="398" r="5" fill="#475569"/>
+  <text x="476" y="402" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#1E293B">外虚线环＝圆唇音（/uː/ /ʊ/ /ɔː/ /ɒ/）</text>
+  <text x="742" y="402" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" fill="#64748B">声带全部振动</text>
+</svg>
